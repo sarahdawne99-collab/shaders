@@ -11,13 +11,7 @@
     "https://sarahdawne99.github.io/shaders/index.json":{
         "url":"http://github.com/vrchat-community/template-package-listing",
         "text":"View on GitHub"
-    },
-    "bannerUrl":"banner.png",
-    "githubRepos":[
-        "vrchat-community/clientsim"
-    ],
-    "packages":[
-        {
+ 
             "name":"com.vrchat.udonsharp",
             "releases":[
                 "https://github.com/vrchat-community/UdonSharp/releases/download/1.1.7/com.vrchat.UdonSharp.zip",
