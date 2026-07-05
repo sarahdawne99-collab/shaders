@@ -1,14 +1,14 @@
 {
-    "name":"Example Listing",
-    "id":"com.vrchat.example-listing",
-    "url":"https://vrchat-community.github.io/template-package-listing/index.json",
-    "author":{
+    "name":"oxharas",
+    "id":"oxharas",
+    "url":"https://sarahdawne99.github.io/shaders/index.json",
+    "author":syyanide
         "email":"developer@vrchat.com",
         "name":"VRChat",
         "url":"https://hello.vrchat.com"
     },
-    "description":"Example listing of VRChat packages",
-    "infoLink":{
+    "description":"shaders",
+    "https://sarahdawne99.github.io/shaders/index.json":{
         "url":"http://github.com/vrchat-community/template-package-listing",
         "text":"View on GitHub"
     },
